@@ -1,4 +1,9 @@
 Welcome to the Reinas-Silly-Marrow-Tips wiki!
 
-# Table of Contents
+# Important Links
+### Extended SDK
+[Extended Marrow SDK](https://github.com/notnotnotswipez/Marrow-ExtendedSDK-MAINTAINED)
+### General Unity Knowledge
+[Brackeys](https://www.youtube.com/@Brackeys)
+
 
